@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 10px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 1.1em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.widget-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.widget-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.widget-box h2 {
+  color: #764ba2;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+/* Accordion стилі */
+#accordion {
+  margin-top: 20px;
+}
+
+#accordion h3 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  font-size: 1.1em;
+}
+
+#accordion .ui-accordion-header-active {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+#accordion div {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+/* Datepicker стилі */
+#datepicker {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+#datepicker:focus {
+  outline: none;
+  border-color: #764ba2;
+  box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+.selected-date {
+  margin-top: 15px;
+  padding: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Slider стилі */
+#slider {
+  margin: 30px 0;
+}
+
+.ui-slider {
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  border: none;
+}
+
+.ui-slider-handle {
+  width: 24px;
+  height: 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  top: -6px;
+}
+
+.ui-slider-range {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+#slider-value {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 2em;
+  color: #764ba2;
+  font-weight: bold;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Tabs стилі */
+#tabs {
+  border: none;
+}
+
+#tabs .ui-tabs-nav {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+#tabs .ui-tabs-nav li {
+  background: #e0e0e0;
+  border: none;
+  border-radius: 8px 8px 0 0;
+  margin-right: 5px;
+}
+
+#tabs .ui-tabs-nav li.ui-tabs-active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#tabs .ui-tabs-nav li a {
+  color: #333;
+  padding: 12px 20px;
+}
+
+#tabs .ui-tabs-nav li.ui-tabs-active a {
+  color: white;
+}
+
+#tabs .ui-tabs-panel {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 0 8px 8px 8px;
+  line-height: 1.8;
+}
+
+/* Tooltip стилі */
+.tooltip-demo {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  cursor: help;
+  margin: 5px;
+  transition: all 0.3s;
+}
+
+.tooltip-demo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.ui-tooltip {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Menu стилі */
+#menu {
+  width: 100%;
+  background: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+#menu .ui-menu-item {
+  margin-bottom: 5px;
+}
+
+#menu .ui-menu-item a {
+  padding: 12px 15px;
+  border-radius: 8px;
+  color: #333;
+  background: #f0f0f0;
+  border: 2px solid transparent;
+  transition: all 0.3s;
+  display: block;
+}
+
+#menu .ui-menu-item a:hover,
+#menu .ui-state-focus {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  transform: translateX(5px);
+}
+
+#menu .ui-menu .ui-menu {
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  padding: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+#menu .ui-menu-item-wrapper {
+  padding: 10px 15px;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
